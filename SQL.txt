@@ -1,0 +1,76 @@
+/*CREATE DATABASE student_db;*/
+/*USE student_db;*/
+/*CREATE TABLE students (
+roll_number INT PRIMARY KEY,
+name VARCHAR(100) NOT NULL,
+marks DOUBLE NOT NULL
+);*/
+/*desc students;*/
+/*INSERT INTO students(roll_number, name, marks)VALUES
+(508,'mouni',100),
+(509,'krishna',99),
+(507,'sai',72);*/
+/*select * FROM STUDENTS; */
+/*select * from students;*/
+/*use jdbc_student_db;*/
+/*select * from students;*/
+-- SELECT DATABASE();
+-- DESC students;
+-- use student_db;
+-- use jdbc_student_db;
+-- select * from students;-- 
+-- CREATE DATABASE collegeDB;
+-- USE collegeDB;
+-- CREATE TABLE students(
+-- student_id INT,
+-- name VARCHAR(50),
+-- age INT,
+-- marks Decimal(5,2)
+-- );
+-- desc students;
+-- INSERT INTO Students
+-- (student_id, name, age, marks)VALUES
+-- (501, 'Rahul', 21, 78),
+-- (502, 'seetha', 22, 86),
+-- (503, 'geetha', 20, 97),
+-- (504, 'raju', 21, 78),
+-- (505, 'rosey', 22, 89); 
+-- select * from students;
+-- select name,marks from students;
+-- CREATE DATABASE houseDB;
+-- USE houseDB;
+-- CREATE TABLE owner(
+-- house_no INT,
+-- place VARCHAR(50),
+-- pincode INT
+-- );
+-- desc owner;
+-- INSERT INTO owner
+-- (house_no,place,pincode)VALUES
+-- (1-2,'mambedu',527541),
+-- (1-3,'pachikapallam',527542),
+-- (1-4,'puttur',527543);
+-- select * from owner;
+-- USE collegeDB;
+-- select * from students;
+ -- SET SQL_SAFE_UPDATES=0;
+-- UPDATE students
+-- SET Marks=99
+--  WHERE student_id=501;
+-- select * from students;
+-- DELETE FROM students
+-- WHERE student_id=505;
+-- select * from students;
+-- ALTER TABLE students
+-- ADD email VARCHAR(100);
+-- select * from students;
+-- DESC STUDENTS;
+ -- alter table students
+--  modify age varchar(100);
+--  DESC STUDENTS;
+-- alter table students
+-- rename column name to student_name;
+-- DESC STUDENTS;
+-- ALTER TABLE students
+-- DROP COLUMN email;
+

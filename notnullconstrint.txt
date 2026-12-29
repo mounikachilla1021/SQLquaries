@@ -1,0 +1,12 @@
+-- not null constrint
+-- create database studentdb;
+-- use studentdb;
+-- create table student(
+-- student_id int,
+-- name varchar(50) not null,
+-- age int
+-- );
+-- insert into student 
+-- values(101, 'mounika',21);
+insert into student
+values (102, 'NULL' ,18);

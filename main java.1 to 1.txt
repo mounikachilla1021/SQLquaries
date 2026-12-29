@@ -1,0 +1,33 @@
+-- create database svpcet;
+-- use svpcet;
+-- create table Department (
+-- dept_id int primary key,
+-- dept_name varchar(50) not null unique
+-- );
+-- create table student(
+-- student_id int primary key,
+-- student_name varchar(50) not null,
+-- age int check(age>17),
+-- email varchar(100) unique,
+-- dept_id int,
+--  foreign key(dept_id)
+--  references Department(dept_id)
+--  );
+-- create table course (
+-- course_id int primary key,
+-- course_name varchar(50) not null,
+-- fee decimal(10,2) default 0
+-- );
+create table Enrollment (
+enrollment_id int primary key,
+student_id int,
+course_id int,
+enrollment_date date default (current_date),
+
+foreign key (student_id)
+references student(student_id),
+
+foreign key (course_id)
+references course(course_id),
+unique(student_id,course_id)
+);

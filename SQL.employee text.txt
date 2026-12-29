@@ -1,0 +1,38 @@
+-- 1.create Database
+-- CREATE DATABASE companyDB;
+-- 2.select Database
+-- USE companyDB;
+-- 3.create employee table
+-- CREATE TABLE Employee(
+--  employee_id INT PRIMARY KEY,
+--  name VARCHAR(50),
+--  age INT,
+--  salary DECIMAL(10,2),
+--  department VARCHAR(50)
+--  );
+-- 4.INSERT FIVE RECORDS
+ -- INSERT INTO Employee VALUES
+--  (101, 'Rahul', 25, 30000, 'IT'),
+-- (102, 'Priya', 28, 35000, 'HR'),
+-- (103, 'Kiran', 30, 40000, 'Finance'),
+--  (104, 'Sneha', 26, 32000, 'IT'),
+--  (105, 'Arun', 29, 38000, 'Marketing');
+
+-- 5. Display Records
+ -- SELECT * FROM Employee;
+
+-- 6. Update Salary
+ -- UPDATE Employee
+-- SET salary = 45000
+-- WHERE employee_id = 103;
+
+-- 7. Add Email Column
+-- ALTER TABLE Employee
+-- ADD email VARCHAR(100);
+
+-- 8. Delete Employee
+-- DELETE FROM Employee
+-- WHERE employee_id = 105;
+-- 9. Display Final Records
+ -- SELECT * FROM Employee;
+ 

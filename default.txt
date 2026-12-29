@@ -1,0 +1,15 @@
+-- default
+-- CREATE DATABASE students;
+-- use students;
+-- CREATE TABLE Employee(
+-- em_id INT PRIMARY KEY,
+-- emp_name VARCHAR(50),
+-- city VARCHAR(50) DEFAULT 'tirupati'
+-- );
+ -- insert into Employee
+--  (em_id, emp_name)
+-- values
+--  (102, 'mouni');
+select * from Employee;
+ 
+ select * from employee;
